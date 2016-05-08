@@ -2,7 +2,7 @@
 In this group project, my initial task is to build robotic arm and find out the specific angle of servo motor to reach the desired direction. I worked with Juliano Eloi to complete this task. At the beginning, when we receive robotic arm, all components are separated, according to its instruction on this website, http://mearm.io/guides/%5bv1.0%5dMeArm%20v1.0%20Manual%20for%20Arduino.pdf .
 , we build it in the initial position that left, right and middle servo motor are all in the 90 degree, and let it becomes as below figure show: 
 
-![angle](http://i.imgur.com/aWJb261.png)
+![angle](http://i.imgur.com/YkGLVL8.png)
 
 Final robot arm is shown as below: 
 
