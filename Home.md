@@ -1,1 +1,1 @@
-# Proposal and Main idea
+## Project Introduction and Background
