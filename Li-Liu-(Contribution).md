@@ -1,1 +1,2 @@
-111
+
+For the gesture sensor MPU6050 and the transmitter part of the bluetooth, each of them need to use an independent serial monitor. Since each arduino can only open one serial window, so we have to use two arduinos here and my work is to combine them together. As you see from the picture, arduino 1 will receive the gesture signals produced by the gesture sensor MPU6050 and send them to arduino 2. Arduino 2 will eventually send the gesture signals to the transmitter part of the bluetooth.
