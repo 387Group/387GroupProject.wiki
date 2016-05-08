@@ -6,7 +6,7 @@ In this group project, my initial task is to build robotic arm and find out the 
 
 Final robot arm is shown as below: 
 
-![arm](http://i.imgur.com/HTTFsRd.jpg)
+![arm](http://i.imgur.com/Qzc1ZTt.png)
 
 Then, because it’s arm is controlled by two servo motors simultaneously: left and right servo motors. We need to find a suitable angle of two servo motors to let arm move smoothly. For the nine situations, Juliano and I tried many times and finally find right angle for every servo motor. 
 
