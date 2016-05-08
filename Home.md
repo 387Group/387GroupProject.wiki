@@ -1,4 +1,6 @@
 #Wireless Gesture Controlled Robotic Arm
+Team member: Juliano Eloi, Jiawei Meng, Yue Li, Li Liu
+
 ![Project](http://i.imgur.com/lo1p8xF.jpg)
 
 ###Introduction
